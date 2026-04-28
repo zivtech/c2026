@@ -1,0 +1,7 @@
+name: Joyus AI Probe
+type: module
+description: 'Spike-only Drupal AI provider, token usage, and observability probe for Joyus planning.'
+package: AI
+core_version_requirement: ^11
+dependencies:
+  - ai:ai

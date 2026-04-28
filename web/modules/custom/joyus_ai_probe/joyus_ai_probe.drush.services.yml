@@ -1,0 +1,11 @@
+services:
+  joyus_ai_probe.commands:
+    class: Drupal\joyus_ai_probe\Commands\JoyusAiProbeCommands
+    arguments:
+      - '@ai.provider'
+      - '@config.factory'
+      - '@module_handler'
+      - '@logger.factory'
+      - '@uuid'
+    tags:
+      - { name: drush.command }

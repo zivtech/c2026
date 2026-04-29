@@ -348,7 +348,7 @@ config:
         page:
           403: /user/login
           404: /404
-          front: /page/10
+          front: /home
         admin_compact_mode: false
         weight_select_max: 100
         default_langcode: en
@@ -502,13 +502,7 @@ config:
         is_admin: false
         permissions:
           - 'access content'
-          - 'access content'
-          - 'access content'
           - 'use klaro'
-          - 'use klaro'
-          - 'use klaro'
-          - 'view media'
-          - 'view media'
           - 'view media'
     user.role.authenticated:
       setProperties:
@@ -516,46 +510,18 @@ config:
         is_admin: false
         permissions:
           - 'access administration pages'
-          - 'access administration pages'
-          - 'access administration pages'
-          - 'access coffee'
-          - 'access coffee'
           - 'access coffee'
           - 'access content'
-          - 'access content'
-          - 'access content'
-          - 'access contextual links'
-          - 'access contextual links'
           - 'access contextual links'
           - 'access navigation'
-          - 'access navigation'
-          - 'access navigation'
-          - 'bypass honeypot protection'
-          - 'bypass honeypot protection'
           - 'bypass honeypot protection'
           - 'delete own files'
-          - 'delete own files'
-          - 'delete own files'
-          - 'skip CAPTCHA'
-          - 'skip CAPTCHA'
           - 'skip CAPTCHA'
           - 'use klaro'
-          - 'use klaro'
-          - 'use klaro'
-          - 'use text format webform_default'
-          - 'use text format webform_default'
           - 'use text format webform_default'
           - 'view media'
-          - 'view media'
-          - 'view media'
-          - 'view own unpublished content'
-          - 'view own unpublished content'
           - 'view own unpublished content'
           - 'view the administration theme'
-          - 'view the administration theme'
-          - 'view the administration theme'
-          - 'view welcome dashboard'
-          - 'view welcome dashboard'
           - 'view welcome dashboard'
     user.settings:
       simpleConfigUpdate:
